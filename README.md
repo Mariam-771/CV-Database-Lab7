@@ -22,6 +22,6 @@ The following five specific business logic queries were implemented as requested
 - **Frontend:** HTML5 (Form-based data entry)
 
 ---
-**Student Name:** Mariam Adel Abdelazim Abdallah Shalaby
-**Department:** Computer & Systems Engineering, Zagazig University
-**Course:** Database Systems Lab
+- **Student Name:** Mariam Adel Abdelazim Abdallah Shalaby
+- **Department:** Computer & Systems Engineering, Zagazig University
+- **Course:** Database Systems Lab
